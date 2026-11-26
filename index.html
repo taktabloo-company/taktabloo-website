@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lange="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport"
+        content="width=device-width,initial-scale=1 . 0">
+        <title>TAK TABLOO  Industrial Enclosures & Cabinest</title>
+
+        <style>
+            * {
+                box-sizing: border-box;
+            }
+
+            body {
+                margin: 0;
+                font-family: arial, sans-serif;
+                color: #26352f;
+                background: #ffffff;
+            }
+
+            header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 20px  7%;
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .logo {
+                font-size: 32px;
+                font-weight: bold;
+                color: #d62929;
+            }
+
+            .logo span {
+                color: #16845b;
+            }
+
+            .tagline {
+                font-size: 12px;
+                color: #555;
+                letter-spacing: 2px;
+            }
+
+            .contact {
+                font-size: 14px;
+                line-height: 1.8;
+            }
+
+            nav {
+                background: #176b4b;
+                padding: 17px 7%;
+                text-align: center;
+            }
+
+            nav a {
+                color: white;
+                text-decoration: none;
+                margin: 0 15px;
+                font-weight: bold;
+            }
+
+            .hero {
+                background: linear-gradient(120deg,#183c32, #287b59);
+                color: white;
+                text-align: center;
+                padding: 100px 20px;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .hero button {
+                background: #d62929;
+                color: white;
+                border: none;
+                padding: 15px 28px;
+                font-size: 16px;
+                cursor: pointer;
+                margin-top: 20px;
+            }
+
+            .features {
+                display: flex;
+                justify-content: space-around;
+                flex-wrap: wrap;
+                padding: 35px 15px;
+                background: #f3f6f4;
+                text-align: center;
+                gap: 20px;
+            }
+
+
+            .feature {
+                padding: 15px;
+            }
+
+            .products {
+                padding: 50px 7%;
+                text-align: center;
+            }
+
+            .products h2 {
+                color: #176b4b;
+            }
+
+            .product {
+                display: inline-block;
+                background: #f3f6f4;
+                padding: 25px;
+                margin: 10px;
+                width: 220px;
+                border-radius: 8px;
+            }
+
+            footer {
+                background: #183c32;
+                color: white;
+                text-align: center;
+                padding: 30px 15px;
+                line-height: 2;
+            }
+
+            /* professional product gallery */
+
+            #gallery {
+                background: #f5f7f5;
+                padding: 60px 7%;
+            }
+
+            #gallery h2 {
+                color: #176b4b;
+                font-size: 30px;
+                margin-bottom: 12px;
+            }
+
+            #gallery .product {
+                width: 42%;
+                max-width: 420px;
+                min-width: 250px;
+                vertical-align: top;
+                background: white;
+                border-radius: 12px;
+                padding: 15px;
+                margin: 15px;
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0. 10);
+                transition: transform 0.3s;
+            }
+
+            #gallery .product:hover {
+                transform: translateY(-5px);
+            }
+
+            #gallery .product img {
+                width: 100%;
+                height: 230px;
+                object-fit: cover;
+                border-radius: 8px;
+            }
+
+            #gallery .product h3 {
+                color: #d62929;
+                margin-top: 15px;
+            }
+
+            #gallery .product p {
+                color: #555;
+                line-height: 1.7;
+            }
+            /* ABOUT COMPANY SECTION */
+
+            .about-company {
+                padding: 70px 8%;
+                background: #ffffff;
+                text-align: center;
+            }
+
+            .about-heading span {
+                color: #d62929;
+                font-size: 13px;
+                font-weight: bold;
+                letter-spacing: 3px;
+            }
+
+            .about-heading h2 {
+                color: #176b4b;
+                font-size: 32px;
+                margin: 15px 0;
+            }
+
+            .about-line {
+                width: 100px;
+                height: 5px;
+                background: linear-gradient(to right, #d62929 50%, #176b6b 50%);
+                margin: 0 auto 35px;
+            }
+
+            .about-content {
+                max-width: 900px;
+                margin: auto;
+                padding: 30px;
+                background: #f5f7f5;
+                border-left: 5px solid #176b4b;
+                border-radius: 10px;
+                text-align: left;
+                line-height: 2;
+            }
+
+            .about-content p {
+                color: #444444;
+                font-size: 16px;
+            }
+            /* ABOUT FEATURE CARDS */
+
+            .about-features {
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 20px;
+                margin-top: 35px;
+            }
+
+            .about-card {
+                flex: 1;
+                min-width: 200px;
+                max-width: 260px;
+                padding: 25px 15px;
+                background: #ffffff;
+                border-top: 4px solid #176b4b;
+                border-radius: 10px;
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0. 10);
+                text-align: center;
+                transition: transform 0.3s;
+            }
+
+            .about-card:hover {
+                transform: translateY(-5px);
+            }
+
+            .about-card h3 {
+                color: #d62929;
+                font-size: 20px;
+            }
+
+            .about-card p {
+                color: #555555;
+                line-height: 1.6;
+            }
+            /* OUR SERVICES SECTION */
+
+            .services-section {
+                padding: 70px 7%;
+                background: #f5f7f5;
+                text-align: center;
+            }
+
+            .services-heading span {
+                color: #d62929;
+                font-size: 13px;
+                font-weight: bold;
+                letter-spacing: 3px;
+            }
+
+            .services-heading h2 {
+                color: #555;
+                margin-bottom: 35px;
+            }
+
+            .services-container {
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 25px;
+            }
+
+            .service-card {
+                width: 300px;
+                background: white;
+                padding: 15px;
+                border-radius: 12px;
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0. 10);
+                transition: transform 0.3s;
+            }
+
+            .service-card:hover {
+                transform: translateY(-5px);
+            }
+
+            .service-card img {
+                width: 100%;
+                height: 220px;
+                object-fit: cover;
+                border-radius: 8px;
+            }
+
+            .service-card h3 {
+                color: #d62929;
+                margin-top: 15px;
+                font-size: 20px;
+            }
+
+            .service-card p {
+                color: #555;
+                line-height: 1.7;
+                font-size: 15px;
+            }
+            /* MOBILE RESPONSIVE DESIGN */
+
+            @media screen and (max-width: 768px) {
+
+                header {
+                    flex-direction: column;
+                    text-align: center;
+                    gap: 15px;
+                }
+
+                nav {
+                    flex-wrap: wrap;
+                    justify-content: center;
+                }
+
+                nav a {
+                    padding: 10px;
+                    font-size: 14px;
+                }
+
+                .hero {
+                    padding: 40px;
+                }
+
+                .hero img {
+                    width: 80%;
+                    max-width: 300px;
+                }
+
+                .products {
+                    padding: 40px;
+                }
+
+                #gallery .product {
+                    width: 90%;
+                    max-width: 420px;
+                    min-width: 0;
+                    margin: 10px auto;
+                }
+
+                .services-section {
+                    padding: 40px 15px;
+                }
+
+                .service-card {
+                    width: 90%;
+                    max-width: 350px;
+                }
+
+                .about-company {
+                    padding: 40px 15px;
+                }
+
+                .about-content {
+                    padding: 20px;
+                }
+
+                .about-card {
+                    width: 90%;
+                }
+            }
+        </style>
+         </head>
+
+         <body>
+
+            <header>
+                <div>
+                    <div class="logo">TAK <span>TABLOO</span></div>
+                    <div class="tagline">INDUSTRAL ENCLOSURES & CABINETS</div>
+                                </div>
+
+                                <div class="contact">
+                                    phone: 024-32221588<br>
+                                    mobile: 09122418454
+                                </div>
+                            </header>
+
+                            <nav>
+                                <a href="#">home</a>
+                                <a href="#products">products</a>
+                                <a href="#about">about us</a>
+                                <a href="#contact">contact us</a>
+                            </nav>
+
+                            <section class="hero">
+
+                                <img src="./images/tak tabloo photos 3.jpg"
+                                   alt="TAK TABLOO Industrial electrical panel"
+                                   style="width: 30%; max-width: 300px; border-radius: 10px;">
+                            
+                                <h1>Industrial electrical Enclosures</h1>
+                                <p>quality . reliability . innovathion</p>
+                                <p>professional solutions for industrial electrical system</p>
+                                <button
+                                onclick="document. getElementById(' products').
+                                scrollIntoView()">
+                                explore our products
+                            </button>
+                        </section>
+
+                        <section class="products" id="gallery">
+
+                            <h2>OUR PRODUCT GALLERY</h2>
+
+                            <p>Industrial electrical Enclosures & cabinets</p>
+
+                            <div class="product">
+                                <img src="./images/ak tabloo photos.jpg"
+                                alt="electrical panel"
+                                style="width: 100%; border-radius:8px;">
+                                <h3>electrical panels</h3>
+                                <p>Industrial electrical panel</p>                       
+                            </div>
+
+                            <div class="product">
+                                <img src="./images/tak tabloo photos 2.jpg"
+                                alt="control cabinet"
+                                style="width: 100%; border-radius: 8px;">
+                                <h3>control cabinets</h3>
+                                <p>Industrial control solutions</p>
+                            </div>
+
+                            <div class="product">
+                                <img src="./images/tak tabloo photos 3.jpg"
+                                alt="Industrial enclosure"
+                                style="width: 100%; border-radius: 8px;">
+                                <h3>Industrial Enclosures</h3>
+                                <p>professional enclosure solutions</p>
+                            </div>
+
+                            <div class="product">
+                                <img src="./images/tak tabloo photos 4.jpg"
+                                     alt="distribution panel"
+                                     style="width: 100%; border-radius: 8px;">
+                                     <h3>distribution panels</h3>
+                                     <p>electrical distributhion solutions</p>
+                            </div>
+
+
+                        </section>
+
+                        <section class="products" id="products">
+                            <h2>our products & services</h2>
+
+                            <div class="product">
+                                <h3>electrical panels</h3>
+                                <p>Industrial electrical panel solutions.</p>
+                            </div>
+
+                            <div class="product">
+                                <h3>control cabinets</h3>
+                                <p>control and automation cabinets.</p>
+                            </div>
+
+                            <div class="product">
+                                <h3>custom Enclosures</h3>
+                                <p>Enclosures designed for customer needs.</p>
+                            </div>
+                        </section>
+
+                        <section class="services-section" id="services">
+
+                            <div class="services-heading">
+                                <span>WHAT WE DO</span>
+                                <h2>OUR SERVICES</h2>
+                                <p>professional Industrial electrical solutions</p>
+                            </div>
+
+                            <div class="servisces-container">
+
+                                <div class="service-card">
+                                    <img src="./images/tak tabloo photos 5.jpg" alt="electrical panel design">
+                                    <h3>electrical panel design</h3>
+                                    <p>professional design of industrial electrical panels</p>
+                                </div>
+
+                                <div class="service-card">
+                                    <img src="./images/tak tabloo photos 6.jpg" alt="manufacturing">
+                                    <h3>panel manufacturing</h3>
+                                    <p>manufacturing of low and medium voltage electrical panels.</p>
+                                </div>
+
+                                <div class="service-card">
+                                    <img src="./images/tak tabloo photos 7.jpg" alt="switchgear">
+                                    <h3>switchgear systems</h3>
+                                    <p>fixed and withdrawable switchgear solutions.</p>
+                                </div>
+
+                                <div class="service-card">
+                                    <img src="./images/tak tabloo photos 8 - Copy.jpg" alt="Industrial control">
+                                    <h3>Industrial control</h3>
+                                    <p>electrical control and monitoring solutions.</p>
+                                </div>
+
+                                <div class="service-card">
+                                    <img src="./images/tak tabloo photos 9 - Copy.jpg" alt="PLC systems">
+                                    <h3>PLC automation</h3>
+                                    <p>production line control using PLC technology.</p>
+                                </div>
+
+                                <div class="service-card">
+                                    <img src="./images/tak tabloo photos 10.jpg" alt="technical solutions">
+                                    <h3>technical solutions</h3>
+                                    <p>Industrial electrical engineering solutions.</p>
+                                </div>
+
+
+                            </div>
+
+
+                        </section>
+
+                        <section class="about-company" id="about">
+
+                            <div class="about-heading">
+                                <span>ABOUT OUR COMPANY</span>
+                                <h2>ABOUT TAK TABLOO</h2>
+                                <div class="about-line"></div>
+                            </div>
+
+                            <div class="about-content">
+
+                                <h3>Industrial electrical solutions</h3>
+
+
+                                <p>
+                                    TAK TABLOO is a subsidiary of tak mahan holding,
+                                                                established in 2003.
+                                </p>
+
+                                <p>
+                                    the company specializes in the design and
+                                     manufacturing of low voltage and medium voltage
+                                      electrical panels, including fixed and withdrawable
+                                                                            swichgear systems.
+                                </p>
+
+                                <p>
+                                    with experienced electrical and mechanical engineers,
+                                     modern machinery, and advanced production technologies,
+                                     TAK TABLOO provides industrial electrical solutions.
+                                </p>
+
+                                <p>
+                                    the company also works in producthon line control
+                                     and monitoring systems using PLC technology
+                                </p>
+
+                                <p>
+                                    our commitment is to quality, reliability, and
+                                     continuous improvement in accordance with
+                                     international standars. 
+                                </p>
+
+
+                            </div>
+
+                            <div class="about-features">
+
+                                <div class="about-card">
+                                    <h3>manufacturing</h3>
+                                    <p>Industrial electrical panels</p>
+                                </div>
+
+                                <div class="about-card">
+                                    <h3>engineering</h3>
+                                    <p>professional technical design</p>
+                                </div>
+
+                                <div class="about-card">
+                                    <h3>quality</h3>
+                                    <p>reliable Industrial solutions</p>
+                                </div>
+
+
+                            </div>
+                            
+                            
+                        </section>
+
+                        <footer id="contact">
+                            <h2>contact us</h2>
+                            phone: 024-32221588<br>
+                            mobile: 09122418454<br>
+                            fax: 024-32221745<br>
+                            email: 1taktabloo@gmail.com<br>
+                            address: zanjan, eshragh Industrial town, mordad street, no. 31/1
+                        </footer>
+
+                        </body>
+                        </html>
+</html>
